@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Gaze Books | AI-Powered Publishing</title>
+    <style>
+        /* Professional Styling */
+        :root {
+            --primary: #1a2a6c; /* Deep Trust Blue */
+            --accent: #f2a900;  /* Crypto Gold */
+            --text: #333;
+            --light: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; line-height: 1.6; color: var(--text); background: var(--light); }
+        
+        /* Navigation */
+        nav { background: var(--primary); color: white; padding: 1rem; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+
+        /* Hero Section */
+        header { background: linear-gradient(rgba(26,42,108,0.8), rgba(26,42,108,0.8)), url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); 
+                 height: 60vh; background-size: cover; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+        header h1 { font-size: 3rem; margin: 0; }
+        header p { font-size: 1.2rem; max-width: 600px; }
+
+        /* Genre Sections */
+        .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; transition: 0.3s; }
+        .card:hover { transform: translateY(-10px); }
+        .card h3 { color: var(--primary); }
+        .card .icon { font-size: 40px; margin-bottom: 10px; }
+
+        footer { background: #222; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <header id="home">
+        <h1>Global Gaze Books</h1>
+        <p>Bridging technology and creativity through AI-enhanced publishing. Exploring Crypto, Culture, and the Arts.</p>
+    </header>
+
+    <div class="container" id="collections">
+        <h2 style="text-align: center; margin-bottom: 40px;">Our Book Collections</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="icon">₿</div>
+                <h3>The Insight Series</h3>
+                <p>Advanced guides on Cryptocurrency, Blockchain, and Financial Charts.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎨</div>
+                <h3>Creative Canvas</h3>
+                <p>Intricate coloring books and artistic journals for all ages.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🐾</div>
+                <h3>Heritage & Heart</h3>
+                <p>Global cultural stories and essential guides for pet lovers.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="about" style="background: white; border-radius: 10px; padding: 40px;">
+        <h2>About Global Gaze Books</h2>
+        <p>Global Gaze Books is a modern publishing house utilizing cutting-edge AI technology to produce high-quality, informative, and beautiful books. Our mission is to provide a "Global Gaze" on topics that matter most to today's readers—from the future of digital finance to the calming world of creative art.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Global Gaze Books | Built with AI Innovation</p>
+    </footer>
+
+</body>
+</html>
